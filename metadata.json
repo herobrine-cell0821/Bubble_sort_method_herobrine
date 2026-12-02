@@ -1,0 +1,8 @@
+{
+  "name": "SortMotion — Bubble Sort Video Studio",
+  "description": "Create, play, scrub, and export 60fps animated videos of the Bubble Sort algorithm with synchronized pseudocode and step-by-step narration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
